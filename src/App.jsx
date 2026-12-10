@@ -54,7 +54,7 @@ function Nav() {
         <nav className="hidden items-center gap-8 text-sm font-medium text-ink/70 md:flex">
           <a href="#how" className="transition hover:text-forest">How it works</a>
           <a href="#features" className="transition hover:text-forest">Why Dennis & Vida</a>
-          <a href="#reviews" className="transition hover:text-forest">Reviews</a>
+          
         </nav>
         <a
           href="#download"
@@ -89,7 +89,7 @@ function Phone() {
             <MapPin className="size-3.5 text-lime" /> Home · East Legon
           </p>
           <div className="mt-3 flex items-center gap-2 rounded-xl bg-cream/10 px-3 py-2.5 text-xs text-cream/70">
-            <Search className="size-3.5" /> Search 8,000+ items…
+            <Search className="size-3.5" /> Search the aisles…
           </div>
         </div>
 
@@ -206,8 +206,8 @@ function Hero() {
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mx-auto mt-6 max-w-md text-lg leading-relaxed text-ink/65 lg:mx-0">
-              Shop 8,000+ items from trusted local stores. A rider picks, packs and
-              pedals to your door in under an hour — tracked live, every step.
+              Shop groceries from trusted local stores. We pick and pack your order, and a rider
+              brings it to your door — tracked live, every step.
             </p>
           </Reveal>
           <Reveal delay={0.24}>
@@ -226,31 +226,6 @@ function Hero() {
               >
                 See how it works
               </a>
-            </div>
-          </Reveal>
-          <Reveal delay={0.32}>
-            <div className="mt-8 flex items-center justify-center gap-3 lg:justify-start">
-              <div className="flex -space-x-2.5">
-                {["🧕", "👨🏾", "👩🏽", "🧔🏿"].map((e) => (
-                  <span
-                    key={e}
-                    className="grid size-9 place-items-center rounded-full border-2 border-cream bg-cream-dim text-base"
-                  >
-                    {e}
-                  </span>
-                ))}
-              </div>
-              <div className="text-left text-sm">
-                <span className="flex items-center gap-1 font-semibold text-forest">
-                  4.8
-                  <span className="flex text-mango">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="size-3.5 fill-current" />
-                    ))}
-                  </span>
-                </span>
-                <span className="text-ink/55">from 2,000+ happy households</span>
-              </div>
             </div>
           </Reveal>
         </div>
@@ -323,19 +298,19 @@ const steps = [
     icon: ShoppingBasket,
     step: "01",
     title: "Fill your basket",
-    body: "Browse aisles from local stores near you. Prices shown are what you pay — no surprises at checkout.",
+    body: "Browse aisles from local stores near you. Every price and fee is shown before you pay.",
   },
   {
     icon: Timer,
     step: "02",
     title: "We pick it fresh",
-    body: "A trained shopper hand-picks every item the moment you order, with smart substitutions you approve in-app.",
+    body: "A trained shopper hand-picks every item the moment you order — exactly what you chose, never swapped.",
   },
   {
     icon: Bike,
     step: "03",
     title: "Track it to your door",
-    body: "Watch your rider move on the live map, chat if you need to, and get it handed over in under an hour.",
+    body: "Watch your rider move on the live map, chat if you need to, and get it handed over at your door.",
   },
 ];
 
@@ -387,14 +362,14 @@ const features = [
   {
     icon: MapPin,
     title: "Live rider tracking",
-    body: "Follow your order on a real map from the store to your street, with an ETA that actually holds.",
+    body: "Follow your order on a real map from the store to your street, with a live estimated arrival time.",
     span: "md:col-span-3",
     accent: "bg-mango/50",
   },
   {
     icon: RefreshCcw,
-    title: "Smart substitutions",
-    body: "If something's out of stock, we suggest the closest match and you approve or decline with one tap.",
+    title: "Never swapped",
+    body: "What you pick is what you get. If something's out of stock, it's refunded to your wallet straight away.",
     span: "md:col-span-2",
     accent: "bg-tomato/30",
   },
@@ -459,13 +434,6 @@ const reviews = [
   },
   {
     quote:
-      "The substitutions feature is genius. They ran out of my usual bread, suggested a better one, and I approved it right from the app.",
-    name: "Kofi M.",
-    role: "East Legon",
-    avatar: "👨🏿",
-  },
-  {
-    quote:
       "As a new mum, Dennis & Vida is a lifesaver. Live tracking means I know exactly when to be at the door — no waiting around with a sleeping baby.",
     name: "Efua A.",
     role: "Dansoman",
@@ -485,7 +453,7 @@ function Testimonials() {
             Loved by households across the city
           </h2>
         </Reveal>
-        <div className="mt-16 grid gap-6 md:grid-cols-3">
+        <div className="mt-16 grid gap-6 md:grid-cols-2">
           {reviews.map((r, i) => (
             <Reveal key={r.name} delay={i * 0.12}>
               <figure className="flex h-full flex-col rounded-3xl border border-forest/10 bg-white p-8 shadow-sm">
@@ -584,12 +552,12 @@ function Footer() {
         <nav className="flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-sm text-ink/55">
           <a href="#how" className="transition hover:text-forest">How it works</a>
           <a href="#features" className="transition hover:text-forest">Why Dennis & Vida</a>
-          <a href="#reviews" className="transition hover:text-forest">Reviews</a>
+          
           <a href="/terms" className="transition hover:text-forest">Terms of Service</a>
           <a href="/privacy" className="transition hover:text-forest">Privacy Policy</a>
           <a href="/help" className="transition hover:text-forest">Help</a>
           <a href="/delete-account" className="transition hover:text-forest">Delete account</a>
-          <a href="mailto:support@dennisandvida.com" className="transition hover:text-forest">Contact</a>
+          <a href="mailto:admin@dennisandvida.com" className="transition hover:text-forest">Contact</a>
         </nav>
         <p className="text-xs text-ink/40">
           © {new Date().getFullYear()} Dennis & Vida. Fresh, fast, dependable.
@@ -613,10 +581,8 @@ export default function App() {
       <main>
         <Hero />
         <Marquee />
-        <Stats />
         <HowItWorks />
         <Features />
-        <Testimonials />
         <Download />
       </main>
       <Footer />

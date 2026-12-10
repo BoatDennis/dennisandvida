@@ -6,7 +6,7 @@ import { ArrowLeft, Mail, Smartphone, Bike, ListChecks, Trash2, Archive, Clock }
 // support.google.com/googleplay/android-developer/answer/13327111). Same address as the Terms, Privacy and
 // Help pages. What is removed and kept follows mgr_close_customer_account (migration 20261103150000, owner
 // decision "close and anonymise", 3 Nov 2026) and rider_request_account_deletion (20261027120000).
-const PRIVACY_EMAIL = "support@dennisandvida.com";
+const PRIVACY_EMAIL = "admin@dennisandvida.com";
 
 const mailto =
   `mailto:${PRIVACY_EMAIL}` +
@@ -73,7 +73,7 @@ export default function DeleteAccount() {
             <Mail className="size-5 shrink-0" aria-hidden="true" /> Ask us by email
           </h2>
           <p className="mt-3 leading-relaxed text-ink/70">
-            Email <span className="font-semibold text-forest break-all">{PRIVACY_EMAIL}</span> with the subject
+            Email <a href={`mailto:${PRIVACY_EMAIL}`} className="font-semibold text-forest underline break-all">{PRIVACY_EMAIL}</a> with the subject
             "Account deletion request". Send it from the email address you registered with, and tell us which app you
             use and the phone number on the account, so we can find it and confirm it's yours.
           </p>
@@ -130,7 +130,7 @@ export default function DeleteAccount() {
             ]}
           />
           <p>
-            You can also ask us to delete or correct particular data without closing your account. See section 7 of
+            You can also ask us to delete or correct particular data without closing your account. See section 9 of
             our{" "}
             <a href="/privacy" className="font-semibold text-forest underline">Privacy Policy</a>.
           </p>

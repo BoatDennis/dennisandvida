@@ -5,7 +5,7 @@ import { ArrowLeft, MessageCircle, Mail, Siren, Bike, Store } from "lucide-react
 // Dennis & Vida support from each app, and what to do when you can't sign in — the
 // in-app chat needs a signed-in account. The address matches the Terms and
 // Privacy pages and app_config.support_email.
-const SUPPORT_EMAIL = "support@dennisandvida.com";
+const SUPPORT_EMAIL = "admin@dennisandvida.com";
 
 const blocks = [
   {
