@@ -355,7 +355,7 @@ const features = [
   {
     icon: Leaf,
     title: "Freshness, guaranteed",
-    body: "Not happy with an item? Tell us in the app and we refund it to your Dennis & Vida wallet instantly — no photos, no phone calls, no fuss.",
+    body: "Item damaged, spoiled, wrong or missing? Tell us in the app within 24 hours of delivery and we refund it to your Dennis & Vida wallet.",
     span: "md:col-span-3",
     accent: "bg-lime/50",
   },
